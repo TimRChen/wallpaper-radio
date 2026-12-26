@@ -1,0 +1,79 @@
+:root {
+  --bg: #fafaf8;
+  --panel: #ffffff;
+  --line: #ecece8;
+  --line-soft: #f3f3ef;
+  --ink: #1f1f1d;
+  --ink-2: #4a4a45;
+  --muted: #8a8a85;
+  --muted-2: #b4b4ae;
+  --accent: #4a7a8c;
+  --accent-soft: rgba(74, 122, 140, 0.09);
+  --danger: #c0665c;
+  --shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+  --shadow-hero: 0 18px 60px rgba(0, 0, 0, 0.14);
+  /* 毛玻璃可调项由 App.vue 运行时写入 */
+  --veil: 0.6;
+  --bg-blur: 60px;
+  --glass: rgba(255, 255, 255, 0.6);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Segoe UI", "Microsoft YaHei UI", "Microsoft YaHei", system-ui, sans-serif;
+  font-size: 13px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+  user-select: none;
+  cursor: default;
+}
+
+button {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  cursor: default;
+}
+
+input {
+  font-family: inherit;
+  font-size: inherit;
+  outline: none;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #e2e2dc;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d2d2cb;
+}
+
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.35s ease;
+}
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
