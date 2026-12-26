@@ -13,10 +13,10 @@
     "windows": [
       {
         "title": "壁纸电台",
-        "width": 1120,
-        "height": 760,
-        "minWidth": 900,
-        "minHeight": 620,
+        "width": 780,
+        "height": 560,
+        "minWidth": 660,
+        "minHeight": 480,
         "decorations": false,
         "center": true,
         "resizable": true

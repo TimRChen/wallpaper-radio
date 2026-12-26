@@ -29,8 +29,8 @@ const onClose = () => withWin((w) => w.close());
 .titlebar {
   position: relative;
   z-index: 5;
-  height: 34px;
-  flex: 0 0 34px;
+  height: 30px;
+  flex: 0 0 30px;
   display: flex;
   align-items: center;
   padding: 0 8px 0 0;

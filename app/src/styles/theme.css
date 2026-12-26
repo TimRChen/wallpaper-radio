@@ -1,17 +1,17 @@
 :root {
-  --bg: #fafaf8;
+  --bg: #f4f3ef;
   --panel: #ffffff;
-  --line: #ecece8;
-  --line-soft: #f3f3ef;
-  --ink: #1f1f1d;
-  --ink-2: #4a4a45;
-  --muted: #8a8a85;
-  --muted-2: #b4b4ae;
-  --accent: #4a7a8c;
-  --accent-soft: rgba(74, 122, 140, 0.09);
-  --danger: #c0665c;
-  --shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
-  --shadow-hero: 0 18px 60px rgba(0, 0, 0, 0.14);
+  --line: rgba(23, 26, 28, 0.08);
+  --line-soft: rgba(23, 26, 28, 0.05);
+  --ink: #15181a;
+  --ink-2: #3c4245;
+  --muted: #7b8183;
+  --muted-2: #aeb3b5;
+  --accent: #2f6f7f;
+  --accent-soft: rgba(47, 111, 127, 0.1);
+  --danger: #d9534f;
+  --shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  --shadow-hero: 0 26px 70px rgba(0, 0, 0, 0.28);
   /* 毛玻璃可调项由 App.vue 运行时写入 */
   --veil: 0.6;
   --bg-blur: 60px;
@@ -33,8 +33,8 @@ body,
 body {
   background: var(--bg);
   color: var(--ink);
-  font-family: "Segoe UI", "Microsoft YaHei UI", "Microsoft YaHei", system-ui, sans-serif;
-  font-size: 13px;
+  font-family: "Segoe UI Variable Text", "Segoe UI", "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei", system-ui, sans-serif;
+  font-size: 12px;
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   overflow: hidden;
@@ -58,22 +58,13 @@ input {
 }
 
 ::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
+  width: 6px;
+  height: 6px;
 }
 ::-webkit-scrollbar-thumb {
-  background: #e2e2dc;
-  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.12);
+  border-radius: 6px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #d2d2cb;
-}
-
-.fade-enter-active,
-.fade-leave-active {
-  transition: opacity 0.35s ease;
-}
-.fade-enter-from,
-.fade-leave-to {
-  opacity: 0;
+  background: rgba(0, 0, 0, 0.2);
 }
